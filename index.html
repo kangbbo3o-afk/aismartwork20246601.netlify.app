@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ko" translate="no"><head>
+<link rel="icon" href="coupang_logo_t.png" type="image/png">
+<meta name="description" content="쿠팡 멤버십 이탈 분석 — 모션 이펙트, e북, 보고서로 보는 이탈 시점·신호·쿠폰·선별 전략 (쿠팡과 무관한 학업 분석 자료)"><meta charset="utf-8"><meta name="google" content="notranslate"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>쿠팡 멤버십 이탈 분석</title><meta name="theme-color" content="#eceef1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eceef1;--ink:#12171d;--mut:#5d6877;--line:#cfd5dd;--red:#b4233f;--card:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Pretendard','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(18px,5vw,64px);background:rgba(236,238,241,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.14em;font-weight:700}
+.top nav{display:flex;gap:22px;align-items:center}.top nav a{text-decoration:none;color:var(--mut)}.top nav a:hover{color:var(--ink)}
+#bgm{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:700 12px 'Noto Sans KR',sans-serif;letter-spacing:.08em;padding:7px 13px;cursor:pointer}
+#bgm i{width:8px;height:8px;border-radius:50%;background:var(--mut)}#bgm.on{background:var(--ink);color:#fff}#bgm.on i{background:#ff6b86;animation:pl 1.2s infinite}
+@keyframes pl{50%{opacity:.35}}
+.wrap{max-width:1040px;margin:0 auto;padding:0 clamp(18px,5vw,64px)}
+.hero{padding:clamp(32px,5vw,56px) 0 30px}
+.kick{font-size:12px;letter-spacing:.2em;color:var(--red);font-weight:700}
+.hero h1{font-size:clamp(30px,4.4vw,54px);line-height:1.2;margin:14px 0 18px;font-weight:800;letter-spacing:-.025em}
+.hero p{max-width:640px;color:var(--mut);font-size:16px;margin:0 0 24px}
+.meta{display:flex;flex-wrap:wrap;gap:36px;border-top:1px solid var(--ink);padding-top:16px;font-size:13px}
+.meta b{display:block;font-size:11px;letter-spacing:.16em;color:var(--mut);font-weight:700;margin-bottom:2px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:13px;letter-spacing:.12em;margin:0 0 18px;padding-top:16px;border-top:1px solid var(--ink)}h2 em{font-style:normal;color:var(--red)}
+section{padding:30px 0}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.w{background:var(--card);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;min-height:200px}
+.w small{font-size:11px;letter-spacing:.16em;color:var(--red);font-weight:700}
+.w h3{font-size:21px;margin:10px 0 10px;line-height:1.35}.w p{color:var(--mut);font-size:14.5px;margin:0 0 22px;flex:1}
+.btn{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;border:1px solid var(--ink);background:var(--ink);color:#fff;padding:10px 16px;font:700 12px 'Noto Sans KR',sans-serif;letter-spacing:.1em;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--red);border-color:var(--red)}.btn.line{background:transparent;color:var(--ink)}.btn.line:hover{color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:34px}
+.st{background:var(--card);border:1px solid var(--line);padding:22px}.st b{display:block;font-size:clamp(30px,4vw,48px);font-weight:800;line-height:1.1}.st b.r{color:var(--red)}.st span{font-size:13.5px;color:var(--mut)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.c{border-top:2px solid var(--ink);padding:16px 0}.c h4{margin:0 0 6px;font-size:18px}.c p{margin:0;color:var(--mut);font-size:14.5px}.c p b{color:var(--ink)}
+.note{margin-top:26px;font-size:13px;color:var(--mut);border-left:3px solid var(--red);padding:4px 0 4px 14px}
+.pn{background:var(--ink);color:#fff;padding:clamp(28px,5vw,56px)}
+.pn h3{font-size:clamp(26px,4vw,44px);margin:6px 0 18px;font-weight:800}.pn .kick{color:#ff6b86}
+.pn ol{margin:0;padding-left:20px;font-size:16px}.pn li{margin-bottom:8px}.pn p{color:#c9d1dc;max-width:760px}
+footer{padding:36px 0 60px;font-size:12px;letter-spacing:.12em;color:var(--mut);display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:30px}
+#vw{position:fixed;inset:0;z-index:100;background:#0a0e13;display:none;flex-direction:column;padding:0}
+#vw.on{display:flex}
+#vw .bar{display:flex;justify-content:space-between;align-items:center;color:#fff;font-size:12px;letter-spacing:.14em;font-weight:700;padding:6px 12px}
+#vw .bar div{display:flex;gap:10px}
+#vw .bar a,#vw .bar button{border:1px solid #fff;background:transparent;color:#fff;padding:5px 12px;font:700 12px 'Noto Sans KR',sans-serif;letter-spacing:.08em;text-decoration:none;cursor:pointer}
+#vw .bar a:hover,#vw .bar button:hover{background:#fff;color:var(--ink)}
+#vw iframe{flex:1;width:100%;border:0;background:#fff}
+@media(max-width:860px){.works,.three{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.top nav a.h{display:none}}
+</style><style>.brand{display:flex;align-items:center;gap:10px;font-size:16px;font-weight:400;letter-spacing:.01em;color:var(--ink);text-decoration:none;text-transform:none}.brand i{width:10px;height:10px;background:var(--red);display:block}</style></head><body>
+<header class="top"><a class="brand" href="#"><img src="coupang_logo_t.png" alt="Coupang" style="height:22px;width:auto;display:block"><span style="font-size:12px;color:var(--mut);border-left:1px solid var(--line);padding-left:10px">쿠팡과 무관한 학업 분석 자료</span></a>
+<nav><a class="h" href="#works">WORKS</a><a class="h" href="#findings">FINDINGS</a><a class="h" href="#note">NOTE</a>
+<button id="bgm" type="button" aria-pressed="false"><i></i><span>BGM OFF</span></button></nav></header>
+
+<main class="wrap">
+<div class="hero"><div class="kick">DATA-DRIVEN CUSTOMER RETENTION</div>
+<h1>멤버십의 성패는<br>얼마나 오래 남는가</h1>
+<p>멤버십 데이터에서 이탈이 언제, 어떤 신호와 함께 반복되는지 분석하고, 한정된 유지 자원을 어디에 먼저 쓸지 제안하는 프로젝트입니다.</p>
+<div class="meta"><div><b>PROJECT</b>Membership Churn</div><div><b>DATA</b>회원 8,000명</div><div><b>FORMAT</b>Motion Effect · E-book · Report</div></div>
+</div>
+
+
+
+<section style="padding-bottom:0"><figure style="margin:0"><img src="hero.png" alt="경과일 구간별 회원 분포와 이탈 비중을 점으로 나타낸 일러스트" style="width:100%;height:auto;display:block;border:1px solid var(--line)"><figcaption style="font-size:13px;color:var(--mut);margin-top:8px">생성형 AI(Claude)가 코드로 생성한 이미지. 점 하나는 회원 20명이며 빨간 점은 이탈 회원입니다.</figcaption></figure></section>
+<section id="works"><h2><em>01</em> SELECTED WORKS</h2>
+<div class="works">
+<div class="w"><small>MOTION EFFECT</small><h3>멤버십 이탈 예측과 고객 유지 전략</h3><p>자막과 더빙을 넣은 모션 이펙트입니다. 이탈 시점, 신호, 쿠폰, 선별, 실행 순서를 약 1분 50초로 보여줍니다.</p><button class="btn" data-open="indexMOTION.html" data-t="MOTION">PLAY MOTION ↗</button></div>
+<div class="w"><small>EDITORIAL · REPORT</small><h3>분석 과정과 핵심 발견, 실행 전략</h3><p>핵심 요약, 용어 풀이, 근거 표와 각주를 책처럼 넘겨 보는 e북입니다.</p><button class="btn" data-open="indexEBOOK.html" data-t="E-BOOK">OPEN E-BOOK ↗</button></div>
+<div class="w"><small>DATA · INSIGHT</small><h3>핵심 지표와 전략의 근거</h3><p>평균에 가려진 이탈 신호를 네 가지 수치로 정리했습니다.</p><a class="btn line" href="#findings">VIEW KEY FINDINGS ↓</a></div>
+</div></section>
+
+
+
+<section id="findings"><h2><em>02</em> KEY FINDINGS — 평균 뒤에 숨은 이탈 신호</h2>
+<div class="stats">
+<div class="st"><b>11.5%</b><span>8,000명 중 918명이 석 달 안에 이탈</span></div>
+<div class="st"><b>33.9%</b><span>마지막 주문 후 30일 넘은 고객의 이탈률</span></div>
+<div class="st"><b>47.3%</b><span>위험 점수 상위 20%에 모인 이탈자</span></div>
+<div class="st"><b class="r">2.36×</b><span>무작위 선별 대비 이탈자를 찾는 효율</span></div></div>
+<div class="three">
+<div class="c"><h4>01 · 시점</h4><p>마지막 주문 후 <b>30일이 지나면 이탈률 33.9%</b>로, 최근 주문 고객(7.7%)의 4.4배입니다.</p></div>
+<div class="c"><h4>02 · 불편</h4><p>배송 지연·반품·문의가 <b>4건 이상이면 이탈률 17.4%</b>로 오릅니다.</p></div>
+<div class="c"><h4>03 · 첫 서비스 경험</h4><p>배달·플레이를 안 쓰고 이용 카테고리도 적은 고객(락인 0점)은 <b>19.6%</b>, 1점이면 <b>12.6%</b>입니다.</p></div></div>
+<figure style="margin:26px 0 0"><img src="graph.png" alt="이탈의 세 가지 신호: 시점, 불편, 첫 서비스 경험별 이탈률" style="width:100%;height:auto;display:block;border:1px solid var(--line);background:#fff"><figcaption style="font-size:13px;color:var(--mut);margin-top:8px">구간별 이탈률(%). 빨간 막대가 가장 주의할 구간입니다.</figcaption></figure>
+<p class="note">이 수치는 관찰 데이터에서 확인한 연관이며 인과가 아닙니다. 특정 기업의 공식 통계로 읽어서는 안 됩니다.</p></section>
+
+<section id="note"><div class="pn"><div class="kick">PROJECT NOTE</div><h3>쿠폰은 마지막 카드입니다</h3>
+<ol><li>제때 보내는 알림</li><li>쌓인 불편과 서비스 문제의 해결</li><li>첫 서비스 이용 유도</li></ol>
+<p style="margin-top:18px">쿠폰 총액을 늘리지 않고, 기존 예산을 효과가 확인된 고객에게 옮깁니다. 이탈률이 가장 높은 유형에는 사람이 직접, 이탈자 수가 가장 많은 유형에는 자동 안내로 대응합니다.</p></div></section>
+<section id="check" style="margin-top:30px"><div class="kick">CHECKER</div><h3 style="font-size:clamp(22px,3vw,30px);margin:6px 0 10px;font-weight:800">우리 고객 신호 점검기</h3>
+<p style="margin:0 0 14px;color:var(--mut)">세 가지 신호를 고르면, 제공 데이터에서 같은 조건이던 회원이 실제로 얼마나 떠났는지 보여 줍니다. 계산한 예측이 아니라 관찰된 비율이며, 원인을 뜻하지 않습니다.</p>
+<style>#ck select{appearance:none;-webkit-appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2312171d' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;border:1px solid var(--line);padding-right:38px;border-radius:0}</style><div id="ck" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,270px));gap:12px;margin-bottom:16px">
+<label style="font-size:13px;font-weight:700">마지막 주문 후<select id="ckT" style="display:block;width:100%;margin-top:6px;padding:10px;font:inherit"><option value="0">0~1일</option><option value="1">2~7일</option><option value="2">8~14일</option><option value="3">15~30일</option><option value="4">30일 초과</option></select></label>
+<label style="font-size:13px;font-weight:700">불편 건수(지연+반품+문의)<select id="ckF" style="display:block;width:100%;margin-top:6px;padding:10px;font:inherit"><option value="0">0건</option><option value="1">1건</option><option value="2">2건</option><option value="3">3건</option><option value="4">4건 이상</option></select></label>
+<label style="font-size:13px;font-weight:700">첫 서비스 락인 점수<select id="ckL" style="display:block;width:100%;margin-top:6px;padding:10px;font:inherit"><option value="0">0점(미이용·카테고리 적음)</option><option value="1">1점</option><option value="2">2점</option><option value="3">3점</option></select></label></div>
+<div id="ckO" style="background:#fff;border:1px solid var(--line);padding:20px"></div></section>
+<script>(function(){var C={"000":[32,1],"001":[125,7],"002":[83,5],"003":[21,1],"010":[64,7],"011":[190,15],"012":[153,7],"013":[33,1],"020":[72,8],"021":[179,20],"022":[142,9],"023":[40,1],"030":[52,8],"031":[110,7],"032":[106,3],"033":[27,2],"040":[65,14],"041":[170,18],"042":[139,7],"043":[39,1],"100":[77,7],"101":[233,20],"102":[207,3],"103":[53,4],"110":[120,13],"111":[336,24],"112":[307,14],"113":[63,4],"120":[142,15],"121":[366,31],"122":[282,13],"123":[64,2],"130":[77,12],"131":[240,24],"132":[190,16],"133":[47,1],"140":[126,35],"141":[312,53],"142":[237,20],"143":[62,4],"200":[38,11],"201":[95,13],"202":[83,6],"203":[21,0],"210":[48,11],"211":[154,14],"212":[117,6],"213":[31,1],"220":[51,11],"221":[130,17],"222":[98,8],"223":[19,0],"230":[36,12],"231":[79,10],"232":[69,3],"233":[12,0],"240":[37,15],"241":[129,22],"242":[78,15],"243":[29,2],"300":[28,8],"301":[75,16],"302":[53,2],"303":[17,0],"310":[43,9],"311":[102,12],"312":[78,10],"313":[17,1],"320":[32,8],"321":[80,13],"322":[66,10],"323":[18,4],"330":[18,3],"331":[58,9],"332":[52,7],"333":[8,0],"340":[25,8],"341":[66,28],"342":[58,12],"343":[12,3],"400":[12,5],"401":[38,8],"402":[28,4],"403":[15,5],"410":[14,8],"411":[41,12],"412":[29,8],"413":[11,3],"420":[11,5],"421":[33,11],"422":[17,6],"423":[9,2],"430":[9,2],"431":[19,10],"432":[15,4],"433":[1,0],"440":[10,7],"441":[25,13],"442":[16,7],"443":[4,1]};var $=function(i){return document.getElementById(i)};
+function run(){var k=$('ckT').value+$('ckF').value+$('ckL').value,c=C[k],o=$('ckO');
+if(!c||c[0]===0){o.innerHTML='<b>이 조합에 해당하는 회원이 데이터에 없습니다.</b>';return}
+var r=c[1]/c[0]*100,avg=11.5,w=Math.min(100,r/50*100);
+var msg=c[0]<30?'표본이 30명 미만이라 참고만 하세요.':(r>avg*1.5?'전체 평균(11.5%)보다 훨씬 높은 조합입니다. 알림·문제 해결·첫 체험 안내를 먼저 검토할 대상입니다.':(r>avg?'평균보다 높은 편입니다.':'평균 이하입니다. 쿠폰을 더 줄 이유가 크지 않은 조합입니다.'));
+o.innerHTML='<div style="font-size:13px;color:var(--mut)">같은 조건의 회원 '+c[0].toLocaleString()+'명 중 '+c[1]+'명 이탈</div><div style="font-size:42px;font-weight:800;color:'+(r>avg?'var(--red)':'var(--ink)')+'">'+r.toFixed(1)+'%</div><div style="height:10px;background:#e3e6eb;margin:10px 0"><div style="height:10px;width:'+w+'%;background:'+(r>avg?'var(--red)':'#8a94a3')+'"></div></div><div style="font-size:12px;color:var(--mut)">전체 평균 11.5% · 막대 끝은 50%</div><p style="margin:10px 0 0">'+msg+'</p>'}
+['ckT','ckF','ckL'].forEach(function(i){$(i).addEventListener('change',run)});run()})();</script>
+
+
+<section id="report" style="margin-top:30px"><div class="kick">REPORT</div><h3 style="font-size:clamp(22px,3vw,30px);margin:6px 0 10px;font-weight:800">분석 보고서 내려받기</h3>
+<p style="margin:0 0 14px;color:var(--mut)">e북과 같은 내용을 22쪽 보고서로 정리했습니다. 분석 대상은 과제로 제공된 쿠팡 멤버십 회원 데이터(8,000명)이며, 쿠팡과 무관한 학업 분석 자료입니다.</p>
+<a href="report.pdf" download style="display:inline-block;padding:11px 20px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;margin-right:8px">PDF 받기</a>
+<a href="report.docx" download style="display:inline-block;padding:11px 20px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700">Word(docx) 받기</a></section>
+<footer><span>멤버십 이탈 예측 및 고객 유지 전략</span><span>DATA · DESIGN · RETENTION</span></footer>
+</main>
+
+<div id="vw" role="dialog" aria-modal="true"><div class="bar"><span id="vt">PROJECT VIEWER</span><div><a id="vn" href="#" target="_blank" rel="noopener">새 탭에서 열기 ↗</a><button id="vc" type="button">닫기 ✕</button></div></div><iframe id="vf" title="project viewer" allow="autoplay; fullscreen"></iframe></div>
+
+<script>
+(function(){
+ var AC=window.AudioContext||window.webkitAudioContext,ctx,mg,tm,i=0,on=false,au=null,mode='';
+ var btn=document.getElementById('bgm'),lab=btn.querySelector('span');
+ var CH=[[130.81,[0,4,7,11]],[98,[0,4,7,12]],[110,[0,3,7,10]],[87.31,[0,4,7,11]]];
+ function f(r,s){return r*Math.pow(2,s/12)}
+ function note(fr,t,d,v){var o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=fr;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.04);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(mg);o.start(t);o.stop(t+d+.05)}
+ function bar(){var c=CH[i%4],t=ctx.currentTime+.05,b=60/92;
+  c[1].forEach(function(s,k){note(f(c[0],s),t,b*4,.05)});
+  [0,1,2,3,4,5,6,7].forEach(function(k){note(f(c[0]*2,c[1][k%4]),t+k*b/2,b*1.2,.03)});
+  i++;tm=setTimeout(bar,b*4*1000-60)}
+ function gen(){if(!AC)return;if(!ctx){ctx=new AC();mg=ctx.createGain();mg.gain.value=0;mg.connect(ctx.destination)}
+  if(ctx.state==='suspended')ctx.resume();mg.gain.cancelScheduledValues(ctx.currentTime);mg.gain.setValueAtTime(mg.gain.value,ctx.currentTime);mg.gain.linearRampToValueAtTime(.7,ctx.currentTime+2.5);clearTimeout(tm);bar();mode='gen'}
+ function stopGen(){if(!ctx)return;clearTimeout(tm);mg.gain.cancelScheduledValues(ctx.currentTime);mg.gain.setValueAtTime(mg.gain.value,ctx.currentTime);mg.gain.linearRampToValueAtTime(0,ctx.currentTime+.6)}
+ function start(){
+  if(au===null){var L=['bgm.mp3','Quiet%20Gallery.mp3','Quiet_Gallery.mp3'],k=0;au=new Audio(L[0]);au.loop=true;au.volume=.35;au.onerror=function(){k++;if(k<L.length){au.src=L[k];au.load();if(on)au.play().then(function(){mode='file'}).catch(function(){})}else{au=false;if(on)gen()}};}
+  if(au){au.play().then(function(){mode='file'}).catch(function(){au=false;gen()})}else gen();
+  on=true;btn.classList.add('on');btn.setAttribute('aria-pressed','true');lab.textContent='BGM ON'}
+ function stop(){if(au&&mode==='file')au.pause();stopGen();on=false;btn.classList.remove('on');btn.setAttribute('aria-pressed','false');lab.textContent='BGM OFF'}
+ btn.onclick=function(){on?stop():start()};
+ var vw=document.getElementById('vw'),vf=document.getElementById('vf'),was=false;
+ document.querySelectorAll('[data-open]').forEach(function(b){b.onclick=function(){
+  var u=b.dataset.open+'?v='+Date.now();document.getElementById('vt').textContent=b.dataset.t;document.getElementById('vn').href=u;
+  was=on;if(on)stop();vf.src=u;vw.classList.add('on')}});
+ function close(){vw.classList.remove('on');vf.src='about:blank';if(was)start()}
+ var first=true;
+ function firstGo(e){if(!first)return;if(e.target.closest&&(e.target.closest('#bgm')||e.target.closest('[data-open]')||e.target.closest('#vw')))return;first=false;if(!on)start()}
+ document.addEventListener('pointerdown',firstGo,true);document.addEventListener('keydown',firstGo,true);
+ btn.addEventListener('click',function(){first=false});
+ document.getElementById('vc').onclick=close;
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&vw.classList.contains('on'))close()});
+})();
+</script></body></html>
