@@ -24,7 +24,7 @@ a{color:inherit}
 .meta b{display:block;font-size:11px;letter-spacing:.16em;color:var(--mut);font-weight:700;margin-bottom:2px}
 h2{display:flex;align-items:baseline;gap:14px;font-size:13px;letter-spacing:.12em;margin:0 0 18px;padding-top:16px;border-top:1px solid var(--ink)}h2 em{font-style:normal;color:var(--red)}
 section{padding:30px 0}
-.works{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.works{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 .w{background:var(--card);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;min-height:200px}
 .w small{font-size:11px;letter-spacing:.16em;color:var(--red);font-weight:700}
 .w h3{font-size:21px;margin:10px 0 10px;line-height:1.35}.w p{color:var(--mut);font-size:14.5px;margin:0 0 22px;flex:1}
@@ -47,6 +47,13 @@ footer{padding:36px 0 60px;font-size:12px;letter-spacing:.12em;color:var(--mut);
 #vw .bar a:hover,#vw .bar button:hover{background:#fff;color:var(--ink)}
 #vw iframe{flex:1;width:100%;border:0;background:#fff}
 @media(max-width:860px){.works,.three{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.top nav a.h{display:none}}
+.wl{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.wl:last-of-type{border-bottom:1px solid var(--line)}
+.wl small{font-size:11px;letter-spacing:.16em;color:var(--red);font-weight:700}
+.wl h3{font-size:21px;margin:8px 0 6px;line-height:1.35}
+.wl p{color:var(--mut);font-size:14.5px;margin:0}
+.wl .btn{flex:none}
+@media(max-width:700px){.wl{flex-direction:column;align-items:flex-start;gap:14px}}
 </style><style>.brand{display:flex;align-items:center;gap:10px;font-size:16px;font-weight:400;letter-spacing:.01em;color:var(--ink);text-decoration:none;text-transform:none}.brand i{width:10px;height:10px;background:var(--red);display:block}</style></head><body>
 <header class="top"><a class="brand" href="#"><img src="coupang_logo_t.png" alt="Coupang" style="height:22px;width:auto;display:block"><span style="font-size:12px;color:var(--mut);border-left:1px solid var(--line);padding-left:10px">쿠팡과 무관한 학업 분석 자료</span></a>
 <nav><a class="h" href="#works">WORKS</a><a class="h" href="#findings">FINDINGS</a><a class="h" href="#note">NOTE</a>
@@ -61,13 +68,13 @@ footer{padding:36px 0 60px;font-size:12px;letter-spacing:.12em;color:var(--mut);
 
 
 
+<section style="padding-bottom:0"><figure style="margin:0"><video id="film" src="opening.mp4" autoplay muted loop playsinline controls preload="auto" style="width:100%;height:auto;display:block;background:#000;border:1px solid var(--line);aspect-ratio:16/9"></video><figcaption style="font-size:13px;color:var(--mut);margin-top:8px">석 달 안에 떠난 회원 가운데 한 사람을 상상해서 만든 15초 AI 영상입니다(CapCut Dreamina, Seedance 2.0). 소리는 영상 오른쪽 아래 버튼으로 켤 수 있습니다.</figcaption></figure></section>
+<section id="works"><h2><em>01</em> WORKS</h2>
+<div class="wl"><div><small>MOTION EFFECT</small><h3>멤버십 이탈 예측과 고객 유지 전략</h3><p>자막과 더빙을 넣은 모션 이펙트입니다. 이탈 시점, 신호, 쿠폰, 선별, 실행 순서를 약 1분 50초로 보여줍니다.</p></div><button class="btn" data-open="indexMOTION.html" data-t="MOTION">PLAY MOTION ↗</button></div>
+<div class="wl"><div><small>EDITORIAL · REPORT</small><h3>분석 과정과 핵심 발견, 실행 전략</h3><p>핵심 요약, 용어 풀이, 근거 표와 각주를 책처럼 넘겨 보는 e북입니다.</p></div><button class="btn" data-open="indexEBOOK.html" data-t="E-BOOK">OPEN E-BOOK ↗</button></div>
+</section>
 <section style="padding-bottom:0"><figure style="margin:0"><img src="hero.png" alt="경과일 구간별 회원 분포와 이탈 비중을 점으로 나타낸 일러스트" style="width:100%;height:auto;display:block;border:1px solid var(--line)"><figcaption style="font-size:13px;color:var(--mut);margin-top:8px">생성형 AI(Claude)가 코드로 생성한 이미지. 점 하나는 회원 20명이며 빨간 점은 이탈 회원입니다.</figcaption></figure></section>
-<section id="works"><h2><em>01</em> SELECTED WORKS</h2>
-<div class="works">
-<div class="w"><small>MOTION EFFECT</small><h3>멤버십 이탈 예측과 고객 유지 전략</h3><p>자막과 더빙을 넣은 모션 이펙트입니다. 이탈 시점, 신호, 쿠폰, 선별, 실행 순서를 약 1분 50초로 보여줍니다.</p><button class="btn" data-open="indexMOTION.html" data-t="MOTION">PLAY MOTION ↗</button></div>
-<div class="w"><small>EDITORIAL · REPORT</small><h3>분석 과정과 핵심 발견, 실행 전략</h3><p>핵심 요약, 용어 풀이, 근거 표와 각주를 책처럼 넘겨 보는 e북입니다.</p><button class="btn" data-open="indexEBOOK.html" data-t="E-BOOK">OPEN E-BOOK ↗</button></div>
-<div class="w"><small>DATA · INSIGHT</small><h3>핵심 지표와 전략의 근거</h3><p>평균에 가려진 이탈 신호를 네 가지 수치로 정리했습니다.</p><a class="btn line" href="#findings">VIEW KEY FINDINGS ↓</a></div>
-</div></section>
+
 
 
 
@@ -98,7 +105,7 @@ footer{padding:36px 0 60px;font-size:12px;letter-spacing:.12em;color:var(--mut);
 function run(){var k=$('ckT').value+$('ckF').value+$('ckL').value,c=C[k],o=$('ckO');
 if(!c||c[0]===0){o.innerHTML='<b>이 조합에 해당하는 회원이 데이터에 없습니다.</b>';return}
 var r=c[1]/c[0]*100,avg=11.5,w=Math.min(100,r/50*100);
-var msg=c[0]<30?'표본이 30명 미만이라 참고만 하세요.':(r>avg*1.5?'전체 평균(11.5%)보다 훨씬 높은 조합입니다. 알림·문제 해결·첫 체험 안내를 먼저 검토할 대상입니다.':(r>avg?'평균보다 높은 편입니다.':'평균 이하입니다. 쿠폰을 더 줄 이유가 크지 않은 조합입니다.'));
+var msg=c[0]<30?'표본이 30명 미만이라 참고만 하세요.':(r>avg*1.5?'전체 평균(11.5%)보다 훨씬 높은 조합입니다. 알림·문제 해결·첫 체험 안내를 먼저 검토할 대상입니다.':(r>avg?'평균보다 높은 편입니다.':'평균 이하입니다. 쿠폰을 더 제공할 이유가 크지 않은 조합입니다.'));
 o.innerHTML='<div style="font-size:13px;color:var(--mut)">같은 조건의 회원 '+c[0].toLocaleString()+'명 중 '+c[1]+'명 이탈</div><div style="font-size:42px;font-weight:800;color:'+(r>avg?'var(--red)':'var(--ink)')+'">'+r.toFixed(1)+'%</div><div style="height:10px;background:#e3e6eb;margin:10px 0"><div style="height:10px;width:'+w+'%;background:'+(r>avg?'var(--red)':'#8a94a3')+'"></div></div><div style="font-size:12px;color:var(--mut)">전체 평균 11.5% · 막대 끝은 50%</div><p style="margin:10px 0 0">'+msg+'</p>'}
 ['ckT','ckF','ckL'].forEach(function(i){$(i).addEventListener('change',run)});run()})();</script>
 
@@ -136,8 +143,12 @@ o.innerHTML='<div style="font-size:13px;color:var(--mut)">같은 조건의 회�
  vf.onload=function(){try{vf.contentWindow.focus()}catch(e){}};
  function close(){vw.classList.remove('on');vf.src='about:blank';if(was)start()}
  var first=true;
- function firstGo(e){if(!first)return;if(e.target.closest&&(e.target.closest('#bgm')||e.target.closest('[data-open]')||e.target.closest('#vw')))return;first=false;if(!on)start()}
+ function firstGo(e){if(!first)return;if(e.target.closest&&(e.target.closest('#bgm')||e.target.closest('#film')||e.target.closest('[data-open]')||e.target.closest('#vw')))return;first=false;if(!on)start()}
  document.addEventListener('pointerdown',firstGo,true);document.addEventListener('keydown',firstGo,true);
+
+ var film=document.getElementById('film');
+ if(film){film.addEventListener('volumechange',function(){if(!film.muted&&film.volume>0&&on){stop()}});
+  document.addEventListener('visibilitychange',function(){});}
  btn.addEventListener('click',function(){first=false});
  document.getElementById('vc').onclick=close;
  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&vw.classList.contains('on'))close()});
