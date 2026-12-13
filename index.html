@@ -47,6 +47,12 @@ footer{padding:36px 0 60px;font-size:12px;letter-spacing:.12em;color:var(--mut);
 #vw .bar a:hover,#vw .bar button:hover{background:#fff;color:var(--ink)}
 #vw iframe{flex:1;width:100%;border:0;background:#fff}
 @media(max-width:860px){.works,.three{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.top nav a.h{display:none}}
+.fl small{font-size:11px;letter-spacing:.16em;color:var(--red);font-weight:700}
+.fl h3{font-size:clamp(20px,2.6vw,26px);margin:8px 0 14px;line-height:1.35;font-weight:800}
+.fc{display:flex;justify-content:space-between;align-items:flex-start;gap:28px;margin-top:14px}
+.fc p{margin:0;max-width:600px;color:var(--ink);font-size:14.5px}
+.fc ul{margin:0;padding:0;list-style:none;font-size:12.5px;color:var(--mut);line-height:1.9;text-align:right;flex:none}
+@media(max-width:700px){.fc{flex-direction:column;gap:10px}.fc ul{text-align:left}}
 .wl{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 0;border-top:1px solid var(--line)}
 .wl:last-of-type{border-bottom:1px solid var(--line)}
 .wl small{font-size:11px;letter-spacing:.16em;color:var(--red);font-weight:700}
@@ -68,7 +74,7 @@ footer{padding:36px 0 60px;font-size:12px;letter-spacing:.12em;color:var(--mut);
 
 
 
-<section style="padding-bottom:0"><figure style="margin:0"><video id="film" src="opening.mp4" autoplay muted loop playsinline controls preload="auto" style="width:100%;height:auto;display:block;background:#000;border:1px solid var(--line);aspect-ratio:16/9"></video><figcaption style="font-size:13px;color:var(--mut);margin-top:8px">석 달 안에 떠난 회원 가운데 한 사람을 상상해서 만든 15초 AI 영상입니다(CapCut Dreamina, Seedance 2.0). 소리는 영상 오른쪽 아래 버튼으로 켤 수 있습니다.</figcaption></figure></section>
+<section style="padding-bottom:0"><div class="fl"><small>OPENING FILM · 15s</small><h3>해지 버튼 앞에서 마음이 바뀌는 순간</h3></div><video id="film" src="opening.mp4" autoplay muted loop playsinline controls preload="auto" style="width:100%;height:auto;display:block;background:#000;border:1px solid var(--line);aspect-ratio:16/9"></video><div class="fc"><p>멤버십 해지를 고민하던 한 사람이 시골에서도 빠르게 도착한 택배를 받고 마음을 돌리는 장면입니다. 분석에서 확인한 이탈 신호가 실제 고객에게는 이런 순간일 수 있다는 가정을 영상으로 옮겼습니다.</p><ul><li>AI 생성 영상 (CapCut Dreamina, Seedance 2.0)</li><li>소리는 영상 오른쪽 아래 버튼으로 켤 수 있습니다</li></ul></div></section>
 <section id="works"><h2><em>01</em> WORKS</h2>
 <div class="wl"><div><small>MOTION EFFECT</small><h3>멤버십 이탈 예측과 고객 유지 전략</h3><p>자막과 더빙을 넣은 모션 이펙트입니다. 이탈 시점, 신호, 쿠폰, 선별, 실행 순서를 약 1분 50초로 보여줍니다.</p></div><button class="btn" data-open="indexMOTION.html" data-t="MOTION">PLAY MOTION ↗</button></div>
 <div class="wl"><div><small>EDITORIAL · REPORT</small><h3>분석 과정과 핵심 발견, 실행 전략</h3><p>핵심 요약, 용어 풀이, 근거 표와 각주를 책처럼 넘겨 보는 e북입니다.</p></div><button class="btn" data-open="indexEBOOK.html" data-t="E-BOOK">OPEN E-BOOK ↗</button></div>
