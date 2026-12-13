@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="ko" translate="no"><head>
-<link rel="icon" href="coupang_logo_t.png" type="image/png">
-<meta name="description" content="쿠팡 멤버십 이탈 분석 — 모션 이펙트, e북, 보고서로 보는 이탈 시점·신호·쿠폰·선별 전략 (쿠팡과 무관한 학업 분석 자료)"><meta charset="utf-8"><meta name="google" content="notranslate"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="favicon.png" type="image/png">
+
+<meta name="description" content="쿠팡 멤버십 이탈 분석 — 모션 이펙트와 e북으로 보는 이탈 시점·신호·쿠폰·선별 전략 (쿠팡과 무관한 학업 분석 자료)"><meta charset="utf-8"><meta name="google" content="notranslate"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>쿠팡 멤버십 이탈 분석</title><meta name="theme-color" content="#eceef1">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -10,9 +11,9 @@
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'Pretendard','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;line-height:1.6;word-break:keep-all}
 a{color:inherit}
 .top{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(18px,5vw,64px);background:rgba(236,238,241,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.14em;font-weight:700}
-.top nav{display:flex;gap:22px;align-items:center}.top nav a{text-decoration:none;color:var(--mut)}.top nav a:hover{color:var(--ink)}
-#bgm{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:700 12px 'Noto Sans KR',sans-serif;letter-spacing:.08em;padding:7px 13px;cursor:pointer}
-#bgm i{width:8px;height:8px;border-radius:50%;background:var(--mut)}#bgm.on{background:var(--ink);color:#fff}#bgm.on i{background:#ff6b86;animation:pl 1.2s infinite}
+.top nav{display:flex;gap:16px;align-items:center;font-size:10.5px}.top nav a{text-decoration:none;color:var(--mut)}.top nav a:hover{color:var(--ink)}
+#bgm{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:700 10px 'Noto Sans KR',sans-serif;letter-spacing:.06em;padding:4px 9px;cursor:pointer}
+#bgm i{width:6px;height:6px;border-radius:50%;background:var(--mut)}#bgm.on{background:var(--ink);color:#fff}#bgm.on i{background:#ff6b86;animation:pl 1.2s infinite}
 @keyframes pl{50%{opacity:.35}}
 .wrap{max-width:1040px;margin:0 auto;padding:0 clamp(18px,5vw,64px)}
 .hero{padding:clamp(32px,5vw,56px) 0 30px}
@@ -83,7 +84,7 @@ footer{padding:36px 0 60px;font-size:12px;letter-spacing:.12em;color:var(--mut);
 <figure style="margin:26px 0 0"><img src="graph.png" alt="이탈의 세 가지 신호: 시점, 불편, 첫 서비스 경험별 이탈률" style="width:100%;height:auto;display:block;border:1px solid var(--line);background:#fff"><figcaption style="font-size:13px;color:var(--mut);margin-top:8px">구간별 이탈률(%). 빨간 막대가 가장 주의할 구간입니다.</figcaption></figure>
 <p class="note">이 수치는 관찰 데이터에서 확인한 연관이며 인과가 아닙니다. 특정 기업의 공식 통계로 읽어서는 안 됩니다.</p></section>
 
-<section id="note"><div class="pn"><div class="kick">PROJECT NOTE</div><h3>쿠폰은 마지막 카드입니다</h3>
+<section id="note"><div class="pn"><div class="kick">PROJECT NOTE</div><h3>쿠폰보다 신호가 먼저입니다</h3>
 <ol><li>제때 보내는 알림</li><li>쌓인 불편과 서비스 문제의 해결</li><li>첫 서비스 이용 유도</li></ol>
 <p style="margin-top:18px">쿠폰 총액을 늘리지 않고, 기존 예산을 효과가 확인된 고객에게 옮깁니다. 이탈률이 가장 높은 유형에는 사람이 직접, 이탈자 수가 가장 많은 유형에는 자동 안내로 대응합니다.</p></div></section>
 <section id="check" style="margin-top:30px"><div class="kick">CHECKER</div><h3 style="font-size:clamp(22px,3vw,30px);margin:6px 0 10px;font-weight:800">우리 고객 신호 점검기</h3>
@@ -102,10 +103,7 @@ o.innerHTML='<div style="font-size:13px;color:var(--mut)">같은 조건의 회�
 ['ckT','ckF','ckL'].forEach(function(i){$(i).addEventListener('change',run)});run()})();</script>
 
 
-<section id="report" style="margin-top:30px"><div class="kick">REPORT</div><h3 style="font-size:clamp(22px,3vw,30px);margin:6px 0 10px;font-weight:800">분석 보고서 내려받기</h3>
-<p style="margin:0 0 14px;color:var(--mut)">e북과 같은 내용을 22쪽 보고서로 정리했습니다. 분석 대상은 과제로 제공된 쿠팡 멤버십 회원 데이터(8,000명)이며, 쿠팡과 무관한 학업 분석 자료입니다.</p>
-<a href="report.pdf" download style="display:inline-block;padding:11px 20px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;margin-right:8px">PDF 받기</a>
-<a href="report.docx" download style="display:inline-block;padding:11px 20px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700">Word(docx) 받기</a></section>
+
 <footer><span>멤버십 이탈 예측 및 고객 유지 전략</span><span>DATA · DESIGN · RETENTION</span></footer>
 </main>
 
@@ -135,6 +133,7 @@ o.innerHTML='<div style="font-size:13px;color:var(--mut)">같은 조건의 회�
  document.querySelectorAll('[data-open]').forEach(function(b){b.onclick=function(){
   var u=b.dataset.open+'?v='+Date.now();document.getElementById('vt').textContent=b.dataset.t;document.getElementById('vn').href=u;
   was=on;if(on)stop();vf.src=u;vw.classList.add('on')}});
+ vf.onload=function(){try{vf.contentWindow.focus()}catch(e){}};
  function close(){vw.classList.remove('on');vf.src='about:blank';if(was)start()}
  var first=true;
  function firstGo(e){if(!first)return;if(e.target.closest&&(e.target.closest('#bgm')||e.target.closest('[data-open]')||e.target.closest('#vw')))return;first=false;if(!on)start()}
