@@ -60,9 +60,10 @@ footer{padding:36px 0 60px;font-size:12px;letter-spacing:.12em;color:var(--mut);
 .wl p{color:var(--mut);font-size:14.5px;margin:0}
 .wl .btn{flex:none}
 @media(max-width:700px){.wl{flex-direction:column;align-items:flex-start;gap:14px}}
+#zm{position:fixed;inset:0;z-index:90;background:rgba(10,14,19,.94);display:none;overflow:auto;-webkit-overflow-scrolling:touch}#zm.on{display:block}#zm img{display:block;min-width:900px;width:96vw;height:auto;margin:56px auto 28px;background:#fff}#zm button{position:fixed;top:10px;right:12px;border:1px solid #fff;background:#0a0e13;color:#fff;padding:6px 14px;font:700 12px 'Noto Sans KR',sans-serif;letter-spacing:.08em;cursor:pointer;z-index:2}.zi{cursor:zoom-in}.zh{font-size:12px;color:var(--mut)}
 </style><style>.brand{display:flex;align-items:center;gap:10px;font-size:16px;font-weight:400;letter-spacing:.01em;color:var(--ink);text-decoration:none;text-transform:none}.brand i{width:10px;height:10px;background:var(--red);display:block}</style></head><body>
 <header class="top"><a class="brand" href="#"><img src="coupang_logo_t.png" alt="Coupang" style="height:22px;width:auto;display:block"><span style="font-size:12px;color:var(--mut);border-left:1px solid var(--line);padding-left:10px">쿠팡과 무관한 학업 분석 자료</span></a>
-<nav><a class="h" href="#works">WORKS</a><a class="h" href="#findings">FINDINGS</a><a class="h" href="#note">NOTE</a>
+<nav><a class="h" href="#works">WORKS</a><a class="h" href="#findings">FINDINGS</a><a class="h" href="#note">NOTE</a><a class="h" href="#check">CHECKER</a>
 <button id="bgm" type="button" aria-pressed="false"><i></i><span>BGM OFF</span></button></nav></header>
 
 <main class="wrap">
@@ -74,12 +75,12 @@ footer{padding:36px 0 60px;font-size:12px;letter-spacing:.12em;color:var(--mut);
 
 
 
-<section style="padding-bottom:0"><div class="fl"><small>OPENING FILM · 15s</small><h3>해지를 망설이던 마음이 바뀌는 순간</h3></div><video id="film" src="opening.mp4" autoplay muted loop playsinline controls preload="auto" style="width:100%;height:auto;display:block;background:#000;border:1px solid var(--line);aspect-ratio:16/9"></video><div class="fc"><p>읍면 지역에서도 빠르게 도착한 택배 한 상자가 멤버십 해지를 고민하던 고객의 마음을 되돌리는 장면입니다. 분석에서 확인한 이탈 신호가 한 사람의 일상에서는 이런 순간으로 나타날 수 있다는 가정을 영상으로 옮겼습니다.</p><ul><li>AI 생성 영상 · CapCut Dreamina (Seedance 2.0)</li><li>소리는 영상 우측 하단 버튼으로 켤 수 있습니다</li></ul></div></section>
+<section style="padding-bottom:0"><div class="fl"><small>OPENING FILM · 15s</small><h3>하루 만에 도착한 택배가 바꾸는 체감</h3></div><video id="film" src="opening.mp4" autoplay muted loop playsinline controls preload="auto" style="width:100%;height:auto;display:block;background:#000;border:1px solid var(--line);aspect-ratio:16/9"></video><div class="fc"><p>노트북 충전기가 고장 나 쿠팡으로 주문한 직장인이, 다음 날 퇴근길 집 앞에 놓인 택배를 보고 놀라는 장면입니다. 읍면 지역에서도 빠른 배송을 경험하면 멤버십을 계속 쓸 이유가 생긴다는 가정을 영상으로 옮긴 것으로, 분석 결과가 아니라 가정한 장면입니다.</p><ul><li>AI 생성 영상 · CapCut AI (Seedance 2.0)</li><li>배경음악 · Suno로 제작한 연주곡</li><li>소리는 영상 우측 하단 버튼으로 켤 수 있습니다</li></ul></div></section>
 <section id="works"><h2><em>01</em> WORKS</h2>
 <div class="wl"><div><small>MOTION EFFECT</small><h3>멤버십 이탈 예측과 고객 유지 전략</h3><p>자막과 더빙을 넣은 모션 이펙트입니다. 이탈 시점, 신호, 쿠폰, 선별, 실행 순서를 약 1분 50초로 보여줍니다.</p></div><button class="btn" data-open="indexMOTION.html" data-t="MOTION">PLAY MOTION ↗</button></div>
 <div class="wl"><div><small>EDITORIAL · REPORT</small><h3>분석 과정과 핵심 발견, 실행 전략</h3><p>핵심 요약, 용어 풀이, 근거 표와 각주를 책처럼 넘겨 보는 e북입니다.</p></div><button class="btn" data-open="indexEBOOK.html" data-t="E-BOOK">OPEN E-BOOK ↗</button></div>
 </section>
-<section style="padding-bottom:0"><figure style="margin:0"><img src="hero.png" alt="경과일 구간별 회원 분포와 이탈 비중을 점으로 나타낸 일러스트" style="width:100%;height:auto;display:block;border:1px solid var(--line)"><figcaption style="font-size:13px;color:var(--mut);margin-top:8px">생성형 AI(Claude)가 코드로 생성한 이미지. 점 하나는 회원 20명이며 빨간 점은 이탈 회원입니다.</figcaption></figure></section>
+<section style="padding-bottom:0"><figure style="margin:0"><img class="zi" tabindex="0" role="button" src="hero.png" alt="경과일 구간별 회원 분포와 이탈 비중을 점으로 나타낸 일러스트(누르면 크게 보기)" style="width:100%;height:auto;display:block;border:1px solid var(--line)"><figcaption style="font-size:13px;color:var(--mut);margin-top:8px">생성형 AI(Claude)가 코드로 생성한 이미지. 점 하나는 회원 20명이며 빨간 점은 이탈 회원입니다. <span class="zh">(누르면 크게 볼 수 있습니다)</span></figcaption></figure></section>
 
 
 
@@ -94,7 +95,7 @@ footer{padding:36px 0 60px;font-size:12px;letter-spacing:.12em;color:var(--mut);
 <div class="c"><h4>01 · 시점</h4><p>마지막 주문 후 <b>30일이 지나면 이탈률 33.9%</b>로, 최근 주문 고객(7.7%)의 4.4배입니다.</p></div>
 <div class="c"><h4>02 · 불편</h4><p>배송 지연·반품·문의가 <b>4건 이상이면 이탈률 17.4%</b>로 오릅니다.</p></div>
 <div class="c"><h4>03 · 첫 서비스 경험</h4><p>배달·플레이를 안 쓰고 이용 카테고리도 적은 고객(락인 0점)은 <b>19.6%</b>, 1점이면 <b>12.6%</b>입니다.</p></div></div>
-<figure style="margin:26px 0 0"><img src="graph.png" alt="이탈의 세 가지 신호: 시점, 불편, 첫 서비스 경험별 이탈률" style="width:100%;height:auto;display:block;border:1px solid var(--line);background:#fff"><figcaption style="font-size:13px;color:var(--mut);margin-top:8px">구간별 이탈률(%). 빨간 막대가 가장 주의할 구간입니다.</figcaption></figure>
+<figure style="margin:26px 0 0"><img class="zi" tabindex="0" role="button" src="graph.png" alt="이탈의 세 가지 신호: 시점, 불편, 첫 서비스 경험별 이탈률(누르면 크게 보기)" style="width:100%;height:auto;display:block;border:1px solid var(--line);background:#fff"><figcaption style="font-size:13px;color:var(--mut);margin-top:8px">구간별 이탈률(%). 빨간 막대가 가장 주의할 구간입니다. <span class="zh">(누르면 크게 볼 수 있습니다)</span></figcaption></figure>
 <p class="note">이 수치는 관찰 데이터에서 확인한 연관이며 인과가 아닙니다. 특정 기업의 공식 통계로 읽어서는 안 됩니다.</p></section>
 
 <section id="note"><div class="pn"><div class="kick">PROJECT NOTE</div><h3>쿠폰보다 신호가 먼저입니다</h3>
@@ -159,4 +160,11 @@ o.innerHTML='<div style="font-size:13px;color:var(--mut)">같은 조건의 회�
  document.getElementById('vc').onclick=close;
  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&vw.classList.contains('on'))close()});
 })();
-</script></body></html>
+</script>
+<div id="zm" role="dialog" aria-modal="true" aria-label="이미지 크게 보기"><button type="button" id="zc">닫기 ✕</button><img id="zi" alt=""></div>
+<script>(function(){var z=document.getElementById('zm'),zi=document.getElementById('zi');
+function open(im){zi.src=im.getAttribute('src');zi.alt=im.alt;z.classList.add('on');z.scrollTop=0;z.scrollLeft=0}
+function close(){z.classList.remove('on');zi.removeAttribute('src')}
+document.querySelectorAll('img.zi').forEach(function(im){im.addEventListener('click',function(){open(im)});im.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(im)}})});
+document.getElementById('zc').onclick=close;z.addEventListener('click',function(e){if(e.target===z)close()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&z.classList.contains('on'))close()})})();</script></body></html>
