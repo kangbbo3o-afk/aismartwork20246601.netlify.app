@@ -155,7 +155,11 @@ o.innerHTML='<div style="font-size:13px;color:var(--mut)">같은 조건의 회�
 
  var film=document.getElementById('film');
  if(film){film.addEventListener('volumechange',function(){if(!film.muted&&film.volume>0&&on){stop()}});
-  document.addEventListener('visibilitychange',function(){});}
+  function mute(){if(!film.muted){film.muted=true}}
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(en){if(en.intersectionRatio<.25)mute()})},{threshold:[0,.25,.5,1]}).observe(film)}
+  else{window.addEventListener('scroll',function(){var r=film.getBoundingClientRect(),h=window.innerHeight||document.documentElement.clientHeight;if(r.bottom<h*.15||r.top>h*.85)mute()},{passive:true})}
+  document.addEventListener('visibilitychange',function(){if(document.hidden)mute()});
+  document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('[data-open]'))mute()},true);}
  btn.addEventListener('click',function(){first=false});
  document.getElementById('vc').onclick=close;
  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&vw.classList.contains('on'))close()});
